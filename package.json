@@ -1,6 +1,7 @@
 {
   "name": "boom-town",
   "version": "1.0.0",
+  "type": "module",
   "description": "3D Physics Destruction Game for Telegram Mini App",
   "scripts": {
     "dev": "vite --port 5173",
